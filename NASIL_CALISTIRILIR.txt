@@ -1,0 +1,41 @@
+====================================================================
+  LARAVEL TASARIM DESENLERİ UYGULAMASI - KULLANIM KILAVUZU
+====================================================================
+
+Bu uygulamayı çalıştırmak için bilgisayarınızda PHP, Laravel veya
+veritabanı kurulu olması GEREKMEZ.
+
+1. TEK TIKLA ÇALIŞTIRMA (ÖNERİLEN)
+--------------------------------------------------------------------
+1) "CALISTIR.bat" dosyasına çift tıklayın.
+2) Eğer Windows "Bilgisayarınız korundu" (SmartScreen) uyarısı
+   gösterirse: "Ek bilgi" -> "Yine de çalıştır" seçeneğine tıklayın.
+3) İlk çalıştırmada bilgisayarınızda PHP yoksa program otomatik olarak
+   resmi taşınabilir PHP 8.3 sürümünü indirip ayarlar, eksik
+   paketleri yükler ve veritabanını hazırlar (1-2 dakika sürebilir).
+   Sonraki açılışlarda doğrudan birkaç saniyede açılır.
+4) Hazırlık bitince varsayılan internet tarayıcınız otomatik olarak
+   açılacaktır (genellikle http://127.0.0.1:8000).
+
+2. UYGULAMA İÇİNDEKİ EKRANLAR
+--------------------------------------------------------------------
+- Ana Sayfa (Sipariş & Bildirimler): http://127.0.0.1:8000
+  * Formdan yeni sipariş oluşturduğunuzda Strategy Pattern ile ödeme
+    hesaplanır, OrderObserver (Observer Pattern) otomatik tetiklenir
+    ve NotificationFactory (Factory Method) ile bildirim logu üretilir.
+
+- Karşılaştırmalı Analiz: http://127.0.0.1:8000/comparison
+  * Aynı ödeme probleminin Design Pattern olmadan (if/elseif) ve
+    Strategy Pattern ile çözülmüş hallerini canlı karşılaştırır.
+
+3. UYGULAMAYI KAPATMA
+--------------------------------------------------------------------
+Açılan siyah komut penceresini kapatmanız veya klavyeden Ctrl + C
+tuşlarına basmanız yeterlidir.
+
+4. TESTLERİ ÇALIŞTIRMAK İSTERSENİZ (İSTEĞE BAĞLI)
+--------------------------------------------------------------------
+Bu klasör içinde terminal açıp:
+  php artisan test
+komutunu çalıştırabilirsiniz.
+====================================================================
